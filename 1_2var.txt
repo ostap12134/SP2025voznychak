@@ -1,0 +1,19 @@
+PROGRAM <_aVF> ; 
+VAR LONG INT _aBC , _dEF , _gHI , _jKL ;
+BEGIN
+  SCAN ( _aBC );
+  SCAN ( _dEF );
+  
+  PRINT ( _aBC ADD _dEF );
+  PRINT ( _aBC SUB _dEF );
+  PRINT ( _aBC MUL _dEF );
+  PRINT ( _aBC DIV _dEF );
+  PRINT ( _aBC MOD _dEF );
+
+(_aBC SUB _dEF) MUL 10 + (_aBC ADD _dEF) DIV 10 := _gHI;
+_gHI ADD _gHI MOD 10 := _jKL;
+
+  PRINT ( _gHI );
+  PRINT ( _jKL );
+
+END

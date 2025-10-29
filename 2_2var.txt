@@ -1,0 +1,35 @@
+PROGRAM <_aVF> ; 
+VAR LONG INT _aBC , _dEF , _gHI , _MAXF ;
+BEGIN
+  SCAN ( _aBC )
+  SCAN ( _dEF )
+  SCAN ( _gHI )
+
+  IF _aBC > _dEF AND _aBC > _gHI {
+    _MAXF := _aBC
+  } ELSE IF _gHI > _aBC AND _dEF > _gHI {
+    _MAXF := _dEF
+  } ELSE {
+    _MAXF := _gHI
+  }
+  PRINT ( _MAX1 )
+
+  IF ( _aBC EQ _dEF ) AND ( _aBC EQ _gHI ) AND ( _dEF EQ _gHI ) {
+    PRINT ( 1 )
+  } ELSE {
+    PRINT ( 0 )
+  }
+    
+  IF NOT ( _aBC > 0 ) OR NOT ( _dEF > 0 ) OR NOT ( _gHI > 0 ) {
+    PRINT ( -1 )
+  } ELSE {
+    PRINT ( 0 )
+  }
+
+  IF _aBC > ( _dEF ADD _gHI ) {
+    PRINT ( 10 )
+  } ELSE {
+    PRINT ( 0 )
+  }
+ 
+END

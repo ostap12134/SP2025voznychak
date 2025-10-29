@@ -1,0 +1,16 @@
+PROGRAM <_aVF> ; 
+VAR LONG INT _aBC , _dEF , _cSL , _dXN, _eQG ;
+BEGIN
+  SCAN ( _aBC )
+  SCAN ( _dEF )
+
+  FOR _cSL := _aBC TO _dEF DO
+    PRINT ( _cSL MUL _cSL )
+
+  _eQG := 0
+  FOR _cSL := 1 TO _aBC DO
+    FOR _dXN := 1 TO _aBC DO
+      _eQG := _eQG ADD 1 
+  PRINT ( _eQG )
+
+END
